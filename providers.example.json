@@ -1,0 +1,7 @@
+{
+  "local-demo": {
+    "base_url": "http://127.0.0.1:9001/v1",
+    "api_key_env": "DEMO_PROVIDER_KEY",
+    "models": ["demo-model"]
+  }
+}
